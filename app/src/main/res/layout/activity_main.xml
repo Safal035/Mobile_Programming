@@ -1,8 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?><!--
+<?xml version="1.0" encoding="utf-8"?>
+<!--
     Lab 1: Unit 2 - View Hierarchy, Widget Attributes & String Resources
     ConstraintLayout allows placing views relative to each other and parent bounds without deep nesting.
 -->
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
@@ -48,16 +50,15 @@
         Demonstrates event handling preparation in Lab 1.
     -->
 
-
     <com.google.android.material.button.MaterialButton
-        android:id="@+id/btnSeeProjects"
+        android:id="@+id/btnStartLab"
         android:layout_width="0dp"
         android:layout_height="56dp"
-        android:layout_marginBottom="20dp"
-        android:text="@string/btn_see_projects"
+        android:layout_marginBottom="92dp"
+        android:text="@string/btn_start_lab"
         android:textSize="16sp"
         android:textStyle="bold"
-        app:backgroundTint="@color/primary_green"
+        app:backgroundTint="@color/purple_200"
         app:cornerRadius="12dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
@@ -65,11 +66,11 @@
         app:layout_constraintStart_toStartOf="parent" />
 
     <com.google.android.material.button.MaterialButton
-        android:id="@+id/btnStartLab"
+        android:id="@+id/btnSeeProjects"
         android:layout_width="0dp"
         android:layout_height="56dp"
-        android:layout_marginBottom="100dp"
-        android:text="@string/btn_start_lab"
+        android:layout_marginBottom="20dp"
+        android:text="@string/btn_see_projects"
         android:textSize="16sp"
         android:textStyle="bold"
         app:backgroundTint="@color/primary_green"
